@@ -52,7 +52,7 @@ I build practical software systems that connect **AI, data, and real-world probl
     <td width="50%" valign="top">
       <h3>🛰️ Aero Scout</h3>
       <p>A flight-deal tracking project that connects travel search data with notifications and spreadsheet-based tracking.</p>
-      <p><a href="https://github.com/Rahil-Mokashi/Aero-Scout"><strong>View repository →</strong></a></p>
+      <p><a href="https://github.com/Rahil-Mokashi/Aero-Scout-V.1"><strong>View repository →</strong></a></p>
       <sub>Python · APIs · Google Sheets</sub>
     </td>
   </tr>
