@@ -56,6 +56,20 @@ I build practical software systems that connect **AI, data, and real-world probl
       <sub>Python · APIs · Google Sheets</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕸️ The Hollow Network</h3>
+      <p>A 3D web game where the level is a graph: every ability you earn is a real, tested algorithm (BFS, DFS, A*, binary search trees, sorting).</p>
+      <p><a href="https://github.com/Rahil-Mokashi/hollow-network"><strong>View repository →</strong></a></p>
+      <sub>TypeScript · React Three Fiber · Zustand</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛢️ Oil Spill Detection &amp; Vessel Attribution</h3>
+      <p>Smart India Hackathon project (NTRO problem statement): detect oil spills in Sentinel-1 SAR imagery, trace them back via wind and currents, and rank suspect vessels from AIS data.</p>
+      <p><a href="https://github.com/Rahil-Mokashi/sih-initial"><strong>View repository →</strong></a></p>
+      <sub>Python · PyTorch · FastAPI</sub>
+    </td>
+  </tr>
 </table>
 
 ## Technical interests
