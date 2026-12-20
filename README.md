@@ -64,8 +64,8 @@ I build practical software systems that connect **AI, data, and real-world probl
       <sub>TypeScript · React Three Fiber · Zustand</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🛢️ Oil Spill Detection &amp; Vessel Attribution</h3>
-      <p>Smart India Hackathon project (NTRO problem statement): detect oil spills in Sentinel-1 SAR imagery, trace them back via wind and currents, and rank suspect vessels from AIS data.</p>
+      <h3>🛢️ Oil Spill Attribution (detection under tuning)</h3>
+      <p>Smart India Hackathon project (NTRO problem statement): trace oil spills in Sentinel-1 SAR imagery back via wind and currents and rank suspect vessels from AIS data. Drift and ranking work on two real cases; the segmentation model is still weak (held-out IoU 0.11) and being tuned.</p>
       <p><a href="https://github.com/Rahil-Mokashi/sih-initial"><strong>View repository →</strong></a></p>
       <sub>Python · PyTorch · FastAPI</sub>
     </td>
