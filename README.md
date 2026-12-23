@@ -24,6 +24,7 @@ I build practical software systems that connect **AI, data, and real-world probl
 - 🧠 Interested in **Artificial Intelligence, Machine Learning, backend engineering, and product development**
 - 🛠️ I enjoy taking projects beyond a prototype: clear workflows, reliable logic, testing, and useful documentation matter to me
 - 🚀 Currently exploring how to build intelligent products that solve meaningful problems
+- ☁️ AWS re/Start Graduate — [verified Credly badge](https://www.credly.com/badges/53190d23-a31c-4784-be78-1aef47e14784/public_url)
 
 ## Featured projects
 
